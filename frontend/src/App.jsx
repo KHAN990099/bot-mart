@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { ShoppingBag, Utensils, Search, Moon, Sun, MapPin, Plus, Minus, Trash2, Bike, LogOut, Package } from "lucide-react";
 
-const API = "http://localhost:5000";
+const API = import.meta.env.VITE_API_URL;
 const fallbackRestaurants = [
   {id:1,name:"Bhopal Pizza House",area:"MP Nagar",cuisine:"Pizza",rating:4.4,delivery:"25–35 min",price:249,image:"https://images.unsplash.com/photo-157 pizza"},
   {id:2,name:"Lakeview Biryani",area:"New Market",cuisine:"Biryani",rating:4.6,delivery:"30–40 min",price:199,image:"https://images.unsplash.com/photo-1563379091339-03246963d96c?w=800"},
